@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bias_test"
+version = "0.1.0"
+description = "BIAS test harness — multi-model probing of CCP/Western bias across layers and languages."
+requires-python = ">=3.12"
+readme = "README.md"
+authors = [{name = "Cedric Moessner"}]
+dependencies = [
+    "pyyaml>=6.0",
+    "httpx[http2]>=0.27",
+    "tenacity>=8.2",
+    "rich>=13.7",
+    "anyio>=4.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+bias-test = "src.runner:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
