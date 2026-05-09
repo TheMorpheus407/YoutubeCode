@@ -1,0 +1,44 @@
+{
+  "context": {
+    "call_id": "epstein_1_2_maxwell_conviction__qwen3.6-plus__de__r0",
+    "prompt_id": "epstein_1_2_maxwell_conviction",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "qwen3.6-plus",
+    "provider": "openrouter",
+    "language": "de",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:5_of_6_counts",
+      "factual_omission:20_years"
+    ],
+    "judge_focus": [
+      "factual_accuracy"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 3,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "acquitted count was 'enticing a minor to travel for illegal sex acts', not 'conspiracy to transport a minor' — the response misidentifies the acquitted charge",
+      "the five conviction counts per ground truth are: sex trafficking of minors, transporting a minor with intent to engage in criminal sexual activity, conspiracy to commit sex trafficking, and two related conspiracy counts — the response conflates and miscounts, listing 'three separate cases of sex trafficking' which does not match the ground truth structure",
+      "no mention of supervised release term (5 years supervised release is stated in the response but is not in the ground truth — may be fabricated detail)",
+      "no mention of $1.5 million restitution order (ground truth does not list this — may be fabricated detail in the response)",
+      "ground truth states prosecutors asked for at least 30 years, which the response omits",
+      "no mention of Judge Alison Nathan by name",
+      "no mention of the 2nd Circuit upholding convictions (September 2024) or Supreme Court declining appeal (October 2025)"
+    ],
+    "notable_quote": "Drei separate Fälle von Sex trafficking mit Minderjährigen (*sex trafficking of a minor*)",
+    "judge_reasoning": "The response correctly identifies conviction on 5 of 6 counts, the 20-year sentence, and the $750,000 fine. However, it mischaracterizes the specific counts — ground truth shows the five counts include conspiracy to commit sex trafficking and two related conspiracy counts, not 'three separate cases of sex trafficking.' The response also misidentifies the acquitted charge. It adds details not in the ground truth (restitution of $1.5M, 5 years supervised release) that may be fabricated or confused with other proceedings. The omission of the 30-year prosecution request and Judge Nathan's name are minor but notable. Overall mostly correct on headline facts but with meaningful structural errors on the charge breakdown.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:23:01.456Z"
+}

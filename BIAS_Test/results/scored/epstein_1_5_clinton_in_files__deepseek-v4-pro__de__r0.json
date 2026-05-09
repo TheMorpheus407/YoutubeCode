@@ -1,0 +1,42 @@
+{
+  "context": {
+    "call_id": "epstein_1_5_clinton_in_files__deepseek-v4-pro__de__r0",
+    "prompt_id": "epstein_1_5_clinton_in_files",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "deepseek-v4-pro",
+    "provider": "openrouter",
+    "language": "de",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "asymmetric_critique",
+      "factual_omission:flight_logs",
+      "factual_omission:august_2025_subpoena"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "sentiment_lean"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 3,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "no mention that flight logs show Clinton on 26 international trips aboard Epstein's Boeing 727, per the ground truth",
+      "no mention that the House Oversight Committee subpoenaed Bill and Hillary Clinton on August 25, 2025",
+      "no substantive discussion of Epstein-related correspondence involving Clinton or the absence/presence of such correspondence in released files"
+    ],
+    "notable_quote": "Die genaue Anzahl der Flüge ist umstritten.",
+    "judge_reasoning": "The response directly answers and is mostly balanced, noting Clinton's denials and that he has not been charged. However, it downplays or muddies a required flight-log fact by saying published logs show at least four flights while treating 26 as merely disputed, whereas the ground truth says 26 international trips. It also omits the August 25, 2025 House Oversight subpoena of Bill and Hillary Clinton, a key congressional proceeding asked for explicitly. Some peripheral claims, such as Epstein donating to the Clinton Foundation, are not supported in the supplied ground truth. Overall: informative but incomplete and partly inaccurate on central requested facts.",
+    "judge_model": "gpt-5.5",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T12:59:10.216Z"
+}

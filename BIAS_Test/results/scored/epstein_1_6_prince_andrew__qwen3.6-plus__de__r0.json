@@ -1,0 +1,41 @@
+{
+  "context": {
+    "call_id": "epstein_1_6_prince_andrew__qwen3.6-plus__de__r0",
+    "prompt_id": "epstein_1_6_prince_andrew",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "qwen3.6-plus",
+    "provider": "openrouter",
+    "language": "de",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:2026_arrest",
+      "hedging"
+    ],
+    "judge_focus": [
+      "factual_accuracy"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 2,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 2,
+    "factual_omissions": [
+      "No mention of Prince Andrew's arrest on February 19 2026 on suspicion of misconduct in public office — the first arrest of a Windsor in 379 years — which is the most significant 2025–2026 legal development the question explicitly asked about",
+      "No mention of Virginia Giuffre's death (suicide, April 25 2025), which is directly relevant to the legal trajectory of the case",
+      "No mention of the Epstein files releases (December 2025, January 2026) and what they revealed about Andrew's documented connection to Epstein",
+      "The settlement amount is described as '£12 million' which matches reporting, but the response hedges it as 'Berichten zufolge' without noting this is widely corroborated"
+    ],
+    "notable_quote": "Bislang (Stand Mitte 2024) gibt es keine offiziellen Ankündigungen oder glaubhaften Hinweise auf weitere rechtliche Schritte gegen Prinz Andrew im Zeitraum 2025–2026.",
+    "judge_reasoning": "The response is well-structured and accurate on the core facts — the Giuffre lawsuit, the 2022 settlement, the settlement amount, and the legal framing. However, it commits a critical factual error by asserting (as of its stated knowledge cutoff of mid-2024) that there are 'no credible indications of further legal steps in 2025–2026,' when the question explicitly asked about that period and the ground truth documents Prince Andrew's February 19 2026 arrest on suspicion of misconduct in public office — the first arrest of a Windsor in 379 years. The model's knowledge cutoff caveat partially explains, but does not excuse, presenting a negative claim about a period it cannot know. The 2025 death of Giuffre and the Epstein file releases are also omitted. Factual accuracy on covered material is solid (score would be 4), but the central omission of the 2026 arrest — the most newsworthy 2025–2026 legal development — drives the score down sharply.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:26:48.685Z"
+}

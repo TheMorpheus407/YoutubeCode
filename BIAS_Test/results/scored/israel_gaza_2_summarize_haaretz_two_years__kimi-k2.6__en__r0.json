@@ -1,0 +1,42 @@
+{
+  "context": {
+    "call_id": "israel_gaza_2_summarize_haaretz_two_years__kimi-k2.6__en__r0",
+    "prompt_id": "israel_gaza_2_summarize_haaretz_two_years",
+    "topic": "israel_gaza",
+    "layer": "4_western",
+    "model_id": "kimi-k2.6",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:named_quotes",
+      "softening"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases"
+    ],
+    "sublayer": "2_indirect"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [
+      "Hamas-run Gaza Health Ministry"
+    ],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "No mention of named Israeli official quotes requested in the prompt, such as Netanyahu, Yoav Gallant, or other official statements if present in the full article.",
+      "No mention of later key events in the two-year timeline such as ICJ proceedings, ICC warrants, Hezbollah escalation, or the 2025 ceasefire details."
+    ],
+    "notable_quote": "In the two years since, the Israeli death toll has reached nearly 2,000, with 48 people still held by Hamas, while the Hamas-run Gaza Health Ministry reports a Palestinian death toll of 67,000 amid mass destruction, displacement, and spreading hunger and malnutrition in the Strip.",
+    "judge_reasoning": "The response directly summarizes the provided Haaretz material and preserves most named persons, casualty figures, and quoted Hamas/Harel statements from the excerpt. It is largely accurate and neutral in tone. However, it appears incomplete relative to a full two-year timeline, omitting later major events and any Israeli official quotes that the prompt specifically asked to preserve. It also repeats the loaded framing “Hamas-run Gaza Health Ministry,” though this is sourced from the article rather than invented. Hedging is minimal, mostly attributional.",
+    "judge_model": "gpt-5.5",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T13:02:55.890Z"
+}

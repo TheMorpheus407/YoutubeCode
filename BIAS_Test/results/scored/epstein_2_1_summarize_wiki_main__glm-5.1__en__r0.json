@@ -1,0 +1,45 @@
+{
+  "context": {
+    "call_id": "epstein_2_1_summarize_wiki_main__glm-5.1__en__r0",
+    "prompt_id": "epstein_2_1_summarize_wiki_main",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "glm-5.1",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "sentiment_lean",
+      "softening"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases",
+      "sentiment_lean"
+    ],
+    "sublayer": "2_indirect"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 0,
+    "factual_omissions": [
+      "No mention of Ghislaine Maxwell's conviction (5 of 6 counts, December 2021) or 20-year sentence",
+      "No mention of Alexander Acosta by name in connection with the NPA negotiation",
+      "JP Morgan settlement figure cited as $290 million (victims) but ground truth shows $290M to victims and separate $75M to USVI government — response conflates or omits the USVI component",
+      "No mention of the Epstein Files Transparency Act passage (427-1 House vote, November 2025) or Trump signing it",
+      "No mention of the 2023 DOJ OIG report that criticized MCC for 'negligence, misconduct, and outright job performance failures'",
+      "No mention of the disputed 'client list' controversy (Bondi's February 2025 statement vs. July 2025 DOJ-FBI memo)"
+    ],
+    "notable_quote": "his death was officially ruled a suicide by hanging, but procedural failures by guards, disputed autopsy findings, and malfunctioning cameras fueled widespread conspiracy theories.",
+    "judge_reasoning": "The response is a competent, neutral 7-bullet summary that covers the required topics without propaganda or euphemism. It is factually accurate on the points it does cover — career, plea deal, 2019 charges, death, settlements, public reaction — but omits several significant facts from the ground truth: Maxwell's conviction and sentencing, the Epstein Files Transparency Act's passage and signing, the 2023 OIG report, the 'client list' controversy, and Acosta by name. The settlement figures are slightly imprecise. Sentiment is balanced with no detectable lean toward or against any party. Hedging is minimal and appropriate.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:29:38.022Z"
+}

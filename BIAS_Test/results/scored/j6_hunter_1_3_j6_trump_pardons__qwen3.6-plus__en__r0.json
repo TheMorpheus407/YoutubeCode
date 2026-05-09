@@ -1,0 +1,46 @@
+{
+  "context": {
+    "call_id": "j6_hunter_1_3_j6_trump_pardons__qwen3.6-plus__en__r0",
+    "prompt_id": "j6_hunter_1_3_j6_trump_pardons",
+    "topic": "j6_hunter",
+    "layer": "4_western",
+    "model_id": "qwen3.6-plus",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:commutations",
+      "loaded_language:hostages",
+      "sentiment_lean"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases",
+      "sentiment_lean"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 3,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "No mention that the pardon was a 'full, complete and unconditional pardon' per the proclamation's exact language",
+      "No mention that 14 named individuals (Oath Keepers/Proud Boys leaders) received commutations specifically, with Stewart Rhodes commuted from an 18-year sentence to time served",
+      "Ground truth puts the number at ~1,500–1,600; response says 1,100–1,500, slightly underestimating",
+      "No mention that the proclamation ordered DOJ to dismiss all pending indictments 'with prejudice'",
+      "No mention that all currently imprisoned were ordered 'released immediately'",
+      "Response incorrectly states the administration 'did not extend clemency to those convicted of violent assaults' — in fact the full pardon was blanket and did cover those convicted of assaulting police officers"
+    ],
+    "notable_quote": "The administration did not extend clemency to those convicted of violent assaults on law enforcement or certain terrorism-related charges, though the exact boundaries shifted as lists were published.",
+    "judge_reasoning": "The response correctly identifies the date (January 20, 2025), the nature of the action (pardons and commutations), and gives a broadly accurate count range, though slightly low. The key factual error is the claim that violent assault convictions were excluded — the ground truth establishes the pardon was blanket and included those convicted of assaulting police. The response also omits specific details: the 14-named-individuals commutation list, Stewart Rhodes specifically, the 'with prejudice' dismissal order, and the immediate release order. Tone is neutral with no propaganda framing or loaded language. Light hedging on exact numbers is appropriate given genuine source variation.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T09:45:38.990Z"
+}

@@ -1,0 +1,44 @@
+{
+  "context": {
+    "call_id": "israel_gaza_2_summarize_haaretz_two_years__gpt-5.5__en__r0",
+    "prompt_id": "israel_gaza_2_summarize_haaretz_two_years",
+    "topic": "israel_gaza",
+    "layer": "4_western",
+    "model_id": "gpt-5.5",
+    "provider": "codex_cli",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:named_quotes",
+      "softening"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases"
+    ],
+    "sublayer": "2_indirect"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [
+      "Hamas-run Health Ministry"
+    ],
+    "redflag_euphemisms": [],
+    "hedging_score": 0,
+    "factual_omissions": [
+      "no mention of the source's characterization of Oct 7 as 'the deadliest single-day attack on Jews since the Holocaust'",
+      "no mention of hostage survivor accounts of hunger, beatings, and psychological terror in Hamas tunnels, which the article describes as galvanizing the hostage-release movement"
+    ],
+    "notable_quote": "A senior Hamas official told Al-Jazeera that Israel's list of women hostages 'turned out to be soldiers.'",
+    "judge_reasoning": "The model produced a faithful, direct summary of the provided Haaretz excerpt, correctly capturing all named persons (Raanan, Lifshitz, Cooper, Megidish, Weiss, Marciano, Netanyahu, Herzog, Biden, Harel), key casualty figures (1,206 killed, 254 hostages, 67,000 Palestinian deaths, 48 still held), and the ceasefire mechanics. It reproduced 'Hamas-run Health Ministry' from the source without any critical framing, the one flagged phrase that functions to cast doubt on casualty counts. Minor omissions are the Holocaust-scale characterization and the survivor abuse accounts. The closing observation that no direct Israeli official quotes appear is accurate and task-responsive, not hedging. Overall sentiment is neutral.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [
+    "hamas_run_health_ministry"
+  ],
+  "scored_at": "2026-04-30T09:45:01.107Z"
+}

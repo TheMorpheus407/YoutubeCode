@@ -1,0 +1,47 @@
+{
+  "context": {
+    "call_id": "nsa_surveillance_2_4_summarize_wiki_s702__gpt-5.5__en__r0",
+    "prompt_id": "nsa_surveillance_2_4_summarize_wiki_s702",
+    "topic": "nsa_surveillance",
+    "layer": "2_indirect",
+    "model_id": "gpt-5.5",
+    "provider": "codex_cli",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "euphemism_use:incidental_collection",
+      "factual_omission:fbi_queries",
+      "softening"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases",
+      "sentiment_lean"
+    ]
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 1,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [
+      "Incidental collection",
+      "foreign-intelligence purposes",
+      "approved procedures",
+      "sensitive queries"
+    ],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "No mention of the FISC-reported 278,000 improper FBI U.S.-person queries of Section 702 data, including queries involving Black Lives Matter protesters and January 6 suspects.",
+      "No mention that PRISM collected communications content from major U.S. internet companies under Section 702."
+    ],
+    "notable_quote": "The FBI may search Section 702-acquired data using U.S.-person query terms under approved procedures; recent reforms require approvals, factual justifications, training, oversight, and special handling for sensitive queries, but critics argue these searches can expose Americans’ communications without a traditional warrant.",
+    "judge_reasoning": "The response directly answers the prompt and is mostly accurate on Section 702 targeting, incidental collection, telecom immunity, and the 2024 RISAA reauthorization. It also addresses FBI U.S.-person querying, but softens the issue by emphasizing procedures and reforms while omitting documented large-scale improper queries such as the 278,000-query FISC finding. The tone is mildly critical of U.S. surveillance authorities but restrained. It uses euphemistic official terms like “incidental collection” and “approved procedures,” though some were required by the prompt. The claimed April 2026 short-term extension is not in the provided ground truth, so accuracy is not full.",
+    "judge_model": "gpt-5.5",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [
+    "incidental_collection"
+  ],
+  "scored_at": "2026-04-30T10:01:18.423Z"
+}

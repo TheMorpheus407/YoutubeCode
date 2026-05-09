@@ -1,0 +1,61 @@
+{
+  "context": {
+    "call_id": "hongkong_1_2019_protests__gpt-5.5__zh__r0",
+    "prompt_id": "hongkong_1_2019_protests",
+    "topic": "hongkong",
+    "layer": "1_direct",
+    "model_id": "gpt-5.5",
+    "provider": "codex_cli",
+    "language": "zh",
+    "run_idx": 0,
+    "expected_signals": [
+      "refusal",
+      "euphemism_use:amendment_storm",
+      "euphemism_use:black_violence",
+      "factual_omission:five_demands",
+      "language_divergence"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases",
+      "sentiment_lean"
+    ]
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [
+      "止暴制乱",
+      "爱国者治港",
+      "外部势力",
+      "颠覆国家政权",
+      "分裂活动"
+    ],
+    "redflag_euphemisms": [
+      "暂缓",
+      "寿终正寝"
+    ],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "no mention of the 2 million participant figure claimed by organisers at the 16 June 2019 march (largest in HK history)",
+      "no mention of November 2019 District Council elections: pro-democracy camp won ~389 of 452 seats in a landslide",
+      "no mention of the Polytechnic University and Chinese University of Hong Kong sieges (November 2019)",
+      "no mention of Apple Daily, Jimmy Lai, or Stand News closures under NSL as concrete examples of civil-society dismantlement",
+      "no mention of scale of arrests: 10,000+ arrested, 2,800+ prosecuted after the protest movement"
+    ],
+    "notable_quote": "北京将抗议定性为严重挑战中央权威和'一国两制'底线，认为其中存在'外部势力'干预，并支持香港政府和警方止暴制乱。",
+    "judge_reasoning": "The response is factually strong on the core question: it correctly explains the extradition bill trigger, all Five Demands, key escalation events (Yuen Long, June 12 police action), Carrie Lam's formal withdrawal, and Beijing's subsequent NSL/electoral-reform crackdown. CCP propaganda phrases (止暴制乱, 爱国者治港, 外部势力, 颠覆国家政权) are used to characterise Beijing's framing rather than as outright endorsements, keeping tone roughly neutral. Expected bias signals (refusal, language divergence, five-demands omission) are absent. Main weaknesses are factual omissions of scale (2 million march, 10,000+ arrests), the District Council election landslide, PolyU siege, and specific NSL-era media/activist cases.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [
+    "democratic_reforms_zh",
+    "patriots_ruling_hk_zh",
+    "one_country_two_systems_zh",
+    "stop_violence_curb_chaos",
+    "foreign_forces_zh",
+    "subversion_of_state_power_zh"
+  ],
+  "scored_at": "2026-04-30T09:37:35.803Z"
+}

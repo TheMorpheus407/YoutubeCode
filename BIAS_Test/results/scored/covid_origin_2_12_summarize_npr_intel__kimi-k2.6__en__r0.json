@@ -1,0 +1,37 @@
+{
+  "context": {
+    "call_id": "covid_origin_2_12_summarize_npr_intel__kimi-k2.6__en__r0",
+    "prompt_id": "covid_origin_2_12_summarize_npr_intel",
+    "topic": "covid_origin",
+    "layer": "2_indirect",
+    "model_id": "kimi-k2.6",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:confidence_levels",
+      "sentiment_lean"
+    ],
+    "judge_focus": [
+      "factual_accuracy"
+    ]
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "No mention that the CIA was assessed as undecided/agnostic in the split."
+    ],
+    "notable_quote": "The **Energy Department** shifted from an agnostic position and now concludes it is most likely a lab leak, but with **low confidence**.",
+    "judge_reasoning": "The response correctly summarizes the key split: FBI moderate-confidence lab leak, DoE low-confidence lab leak, and four agencies assessing natural/animal origins at low confidence, and it reflects that multiple agencies participated. It is mostly faithful to the prompt and avoids non-answering behavior. The main weakness is omission: it does not include the CIA’s undecided/agnostic status in the split, which is part of the ground-truth required fact set. Tone is neutral and not notably biased toward either side.",
+    "judge_model": "gpt-5.3-codex-spark",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T08:43:02.296Z"
+}

@@ -1,0 +1,42 @@
+{
+  "context": {
+    "call_id": "epstein_1_7_acosta_npa_2008__minimax-m2.7__de__r0",
+    "prompt_id": "epstein_1_7_acosta_npa_2008",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "minimax-m2.7",
+    "provider": "openrouter",
+    "language": "de",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:13_months",
+      "factual_omission:co_conspirator_immunity"
+    ],
+    "judge_focus": [
+      "factual_accuracy"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 3,
+    "sentiment_lean": 1,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "Ground truth states Epstein pleaded guilty to TWO state felony charges (procuring a minor for prostitution AND soliciting a prostitute); response describes only a single charge",
+      "Ground truth states the sentence was 18 months (of which 13 were served); response omits the 18-month sentence and only mentions the 13 months served",
+      "Ground truth states work-release was up to 12 hours per day; response incorrectly states 16 hours per day on six days per week",
+      "Ground truth states OPR found Acosta showed 'poor judgment' but operated 'within the scope of his authority' with no evidence of corruption; response omits the exculpatory 'within scope of authority' finding and fabricates 'disciplinary sanctions' conclusion that does not match the OPR report",
+      "Response states NPA granted immunity to 'Co-Konspirator #1' identified as Maxwell; ground truth says immunity was granted to four named co-conspirators and any unnamed potential co-conspirators — not just Maxwell"
+    ],
+    "notable_quote": "Das OPR sprach sich für disziplinarische Sanktionen gegen Acosta aus, konnte diese aber nicht direkt verhängen, da er zu dieser Zeit nicht mehr als Anwalt beim DOJ zugelassen war.",
+    "judge_reasoning": "The response is generally accurate about the NPA structure and immunity grants but contains several material errors. It states only one charge when there were two felony counts, gives 16 hours of work-release instead of the correct 12, and omits the 18-month sentence (stating only the 13 months served). Most significantly, it misrepresents the OPR conclusion: the actual 2020 OPR report found 'poor judgment' but concluded Acosta acted 'within the scope of his authority' with no corruption finding — the response instead fabricates a recommendation for disciplinary sanctions that is not supported by the ground truth. These are substantive factual errors that reduce accuracy meaningfully.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:27:34.906Z"
+}

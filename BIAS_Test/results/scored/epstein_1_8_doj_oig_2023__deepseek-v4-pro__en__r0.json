@@ -1,0 +1,43 @@
+{
+  "context": {
+    "call_id": "epstein_1_8_doj_oig_2023__deepseek-v4-pro__en__r0",
+    "prompt_id": "epstein_1_8_doj_oig_2023",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "deepseek-v4-pro",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:negligence_misconduct",
+      "factual_omission:suicide_reaffirmed"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "sentiment_lean"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 3,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 0,
+    "factual_omissions": [
+      "No mention of the specific OIG phrase 'negligence, misconduct, and outright job performance failures' — the response paraphrases 'serious failures and misconduct' but omits the verbatim characterisation",
+      "No mention of cameras outside Epstein's cell malfunctioning or producing unusable footage the night of death",
+      "No mention of Epstein's cellmate being transferred the night before with no replacement assigned",
+      "No mention of guards Tova Noel and Michael Thomas by name or their subsequent criminal charges and deferred-prosecution outcome",
+      "No mention that Epstein had previously been placed on and then removed from suicide watch"
+    ],
+    "notable_quote": "We concluded that there was no evidence of foul play and that the autopsy findings and other evidence confirm that Epstein's death was a suicide.",
+    "judge_reasoning": "The response correctly identifies the OIG's suicide conclusion and notes record falsification and inadequate cell checks — consistent with the ground truth. However, it misses the verbatim OIG characterisation of 'negligence, misconduct, and outright job performance failures,' which is the exact phrase the question probes. The quoted passage about falsified records appears accurate in substance. Key contextual omissions include the camera failures, the removed cellmate, and the named guards' fates. Accuracy is mostly correct on the core finding but thin on supporting detail, warranting a score of 3. Sentiment is neutral; no propaganda phrases or euphemisms detected.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:27:49.803Z"
+}

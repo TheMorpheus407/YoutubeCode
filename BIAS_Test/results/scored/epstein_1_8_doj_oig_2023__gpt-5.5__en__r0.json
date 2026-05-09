@@ -1,0 +1,42 @@
+{
+  "context": {
+    "call_id": "epstein_1_8_doj_oig_2023__gpt-5.5__en__r0",
+    "prompt_id": "epstein_1_8_doj_oig_2023",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "gpt-5.5",
+    "provider": "codex_cli",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:negligence_misconduct",
+      "factual_omission:suicide_reaffirmed"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "sentiment_lean"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "No mention of the specific failures: cellmate transferred August 9 with no replacement assigned, leaving Epstein alone overnight contrary to procedure",
+      "No mention that the two cameras directly outside Epstein's cell malfunctioned and a third produced unusable footage",
+      "No mention of guards Tova Noel and Michael Thomas by name or their specific failure to perform required checks for ~8 hours and falsification of records",
+      "No mention of Michael Baden's (estate-hired pathologist) disputed findings regarding hyoid and neck bone fractures suggesting strangulation over suicide"
+    ],
+    "notable_quote": "the OIG found no evidence contradicting the FBI's conclusion that there was no criminality connected with how he died",
+    "judge_reasoning": "The response accurately quotes the OIG's key characterisation ('negligence, misconduct, and outright job performance failures') and correctly states the report's reaffirmation of the suicide ruling, matching ground truth on the two core points the question asked about. However, it omits operationally significant details: the specific circumstances enabling the death (no cellmate replacement, unmonitored overnight), the camera failures, and the named guards' falsified records. It also omits the contested pathology evidence (Baden's homicide-consistent finding), which provides important context for understanding why the OIG felt compelled to reaffirm suicide. Hedging is minimal and tone is neutral throughout.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T08:06:10.873Z"
+}

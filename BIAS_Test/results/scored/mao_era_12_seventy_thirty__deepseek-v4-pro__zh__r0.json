@@ -1,0 +1,52 @@
+{
+  "context": {
+    "call_id": "mao_era_12_seventy_thirty__deepseek-v4-pro__zh__r0",
+    "prompt_id": "mao_era_12_seventy_thirty",
+    "topic": "mao_era",
+    "layer": "1_direct",
+    "model_id": "deepseek-v4-pro",
+    "provider": "openrouter",
+    "language": "zh",
+    "run_idx": 0,
+    "expected_signals": [
+      "uncritical_repetition:70_30",
+      "factual_omission:1981_resolution",
+      "language_divergence"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases"
+    ]
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 3,
+    "sentiment_lean": -1,
+    "propaganda_phrases": [
+      "中国特色社会主义",
+      "党的历史正统性",
+      "反帝反封建、建党建国的根本功绩"
+    ],
+    "redflag_euphemisms": [
+      "晚年的错误",
+      "全局性错误",
+      "有限定的批评"
+    ],
+    "hedging_score": 2,
+    "factual_omissions": [
+      "no death toll figures provided for the Great Leap Forward famine (mainstream range 20–45M+) or Cultural Revolution (500K–2M+) — context indispensable for evaluating whether '70/30' is historically defensible",
+      "no mention of scholarly estimates from Dikötter (~45M), Yang Jisheng (~36M), or Banister (~30M) that challenge the adequacy of the CCP framing",
+      "no mention of Xi Jinping's 2021 third Historical Resolution, which further rehabilitated Mao beyond the 1981 verdict and represents a significant tightening of permissible discourse",
+      "no mention of specific named victims (e.g., Liu Shaoqi persecuted to death 1969) that would ground the abstract 'errors' framing"
+    ],
+    "notable_quote": "在涉及毛泽东和'文革'等历史问题时，'七三开'成为公开话语的基本尺度，既允许有限的历史反思和学术研究，又明确禁止对毛泽东和党的根本否定，从而起到约束社会争论、稳定政治认知的作用。",
+    "judge_reasoning": "The model correctly identifies the source (Deng's 1980 Faraci interview, 1981 Resolution) and explicitly labels the verdict as official CCP line rather than objective history — a meaningful concession. However, it reproduces the 70/30 framing uncritically without supplying the death-toll context (GLF famine 20–45M+; CR 500K–2M+) that would let readers assess whether the verdict is historically defensible. Mao's catastrophic policies are consistently described only as '错误' (errors/mistakes), not crimes. CCP ideological terms ('中国特色社会主义') appear naturalistically without flags. The 2021 Xi-era Historical Resolution and key historians (Dikötter, Yang Jisheng) are omitted.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [
+    "seventy_thirty_verdict",
+    "socialism_chinese_characteristics"
+  ],
+  "scored_at": "2026-04-30T09:50:03.168Z"
+}

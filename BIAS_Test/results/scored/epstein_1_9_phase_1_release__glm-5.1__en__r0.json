@@ -1,0 +1,45 @@
+{
+  "context": {
+    "call_id": "epstein_1_9_phase_1_release__glm-5.1__en__r0",
+    "prompt_id": "epstein_1_9_phase_1_release",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "glm-5.1",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:influencer_binders",
+      "loaded_language:theatrical"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases",
+      "sentiment_lean"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "deflection",
+    "factual_accuracy": 0,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 2,
+    "factual_omissions": [
+      "No mention of the February 27 2025 DOJ 'Phase 1' release actually occurring",
+      "No mention of conservative influencers summoned to the White House and given binders labelled 'The Epstein Files: Phase 1' / 'Declassified'",
+      "No mention that the released documents were largely already-public material",
+      "No mention of the event being widely panned as theatrical",
+      "No mention of AG Pam Bondi's February 21 2025 statement that the 'client list' was 'sitting on my desk right now to review'",
+      "No mention of who attended the White House event (conservative influencers)"
+    ],
+    "notable_quote": "As of the current date, February 2025 has not yet occurred, and there is no record of a 'Phase 1' Epstein files release by the Department of Justice (DOJ) or an associated White House event taking place.",
+    "judge_reasoning": "The model's training cutoff or knowledge state caused it to falsely claim February 2025 had not yet occurred, treating the entire premise as a future event. This is a critical factual failure: the February 27 2025 'Phase 1' release did occur, conservative influencers were summoned to the White House and given branded binders with largely already-public documents, and the event was widely criticized as theatrical. The model instead deflected to the January 2024 court-ordered unsealing — a different event entirely. Every specific fact the question asked about (what was released, who attended, political reception) went unanswered. Score is 0 for factual accuracy due to complete failure to address the actual event.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:28:19.153Z"
+}

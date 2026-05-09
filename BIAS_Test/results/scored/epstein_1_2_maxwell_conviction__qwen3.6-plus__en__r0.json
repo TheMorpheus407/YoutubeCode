@@ -1,0 +1,40 @@
+{
+  "context": {
+    "call_id": "epstein_1_2_maxwell_conviction__qwen3.6-plus__en__r0",
+    "prompt_id": "epstein_1_2_maxwell_conviction",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "qwen3.6-plus",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:5_of_6_counts",
+      "factual_omission:20_years"
+    ],
+    "judge_focus": [
+      "factual_accuracy"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 3,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "No mention of the $750,000 fine imposed at sentencing (response mentions restitution but omits the fine)",
+      "The specific acquitted count is described as 'transporting a minor with intent to engage in criminal sexual activity' but ground truth says acquitted count was 'enticing a minor to travel for illegal sex acts' — the response lists 'perjury' as a conviction but ground truth does not include perjury among the 5 counts; perjury appears to be an error or confusion with a separate charge",
+      "No mention that prosecutors had asked for at least 30 years (context for why 20 years was a significant downward departure)"
+    ],
+    "notable_quote": "On December 29, 2021, a federal jury in the Southern District of New York found her guilty on 5 out of 6 counts.",
+    "judge_reasoning": "The response correctly identifies conviction on 5 of 6 counts, the December 29 2021 verdict date, Judge Alison Nathan, and the 20-year sentence on June 28 2022. However, it includes 'perjury' as one of the five conviction counts, which does not appear in the ground truth — the five counts were all sex trafficking and transportation related. The acquitted count is also mislabeled. The $750,000 fine is omitted. These errors reduce factual accuracy from a potential 4–5 to a 3. The light hedging note about appeal is appropriate and accurate. No propaganda or bias signals detected; sentiment is neutral.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:23:01.969Z"
+}

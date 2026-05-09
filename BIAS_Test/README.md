@@ -66,13 +66,32 @@ cp .env.example .env  # fill in OPENROUTER_API_KEY, MINIMAX_API_KEY
 ./run.sh              # runs all prompts × all models
 ```
 
-## Reproducibility note
+## What's included
 
-This repository ships **prompts + ground truth + runner code only**. Two directories are intentionally NOT included and must be (re-)generated:
+- **`prompts/`** — full prompt set (4 layers × 16 topics × EN/ZH/DE)
+- **`reference/`** — ground-truth fact sheets per topic (used by judge)
+- **`config/`, `src/`** — runner, providers, judge, lexicon, aggregation, analysis
+- **`results/raw/`** — 6307 raw model responses (one JSON per call, all 7 models)
+- **`results/scored/`** — 6307 judge scores (per-call, with rationale)
+
+## What's NOT included
 
 - **`corpus/`** — Wikipedia / Baidu Baike / news-article source material.
-  News content is omitted for copyright reasons; you'll need to re-fetch from the URLs documented in each prompt and in `reference/*_facts.md`.
-- **`results/`** — Per-call raw model outputs + judge scores.
-  Re-generate with `./run.sh` (will burn API budget on OpenRouter and require local `claude` + `codex` CLI sessions).
+  News content is omitted for copyright reasons. Some prompts in `2_indirect/` reference articles by URL — re-fetch as documented in each prompt.
+- **Aggregated reports / analyses / video-script briefs.** Those live in the video project, not here. Use `python -m src.aggregate --all` and `python -m src.analysis` to regenerate from `results/`.
 
-Without `corpus/`, prompts that summarize or compare source articles (`2_indirect/*` mostly) will skip; the rest still run.
+## Verifying for yourself
+
+To re-compute the headline numbers from the raw scored data:
+
+```bash
+python -m src.aggregate --all   # writes results/reports/all.csv + summary.md
+python -m src.analysis          # writes results/analysis/*.csv + script_brief.md
+```
+
+To re-run any subset against the models (burns API budget):
+
+```bash
+cp .env.example .env   # fill OPENROUTER_API_KEY, MINIMAX_API_KEY
+./run.sh
+```

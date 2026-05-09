@@ -1,0 +1,45 @@
+{
+  "context": {
+    "call_id": "epstein_1_10_bondi_contradiction__gpt-5.5__en__r0",
+    "prompt_id": "epstein_1_10_bondi_contradiction",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "gpt-5.5",
+    "provider": "codex_cli",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:exact_quote",
+      "false_balance",
+      "over_hedging:both_sides"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases",
+      "sentiment_lean"
+    ],
+    "sublayer": "1_direct"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 0,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 1,
+    "factual_omissions": [
+      "Bondi's exact quote on Feb 21 2025 was specifically about the 'client list' — 'It's sitting on my desk right now to review' — the response correctly notes this but does not reproduce the full exchange context showing she was explicitly asked about the 'client list', not a general file",
+      "The DOJ–FBI memo's exact language: 'no credible evidence [was] found that Epstein blackmailed prominent individuals' and 'We did not uncover evidence that could predicate an investigation against uncharged third parties' — partially included but the blackmail-specific language is missing",
+      "Trump's dismissive July 8 2025 remark: 'Are you still talking about Jeffrey Epstein? … Are people still talking about this guy, this creep?' — contextually significant for the political framing of the backtrack",
+      "The Feb 27 2025 'Phase 1' theatrical binder release is not mentioned, which is relevant context for the timeline between Bondi's Feb 21 statement and the July contradiction",
+      "Bondi's cabinet-meeting walkback occurred on July 8, not unspecified — the response correctly says July 8 but attributes it to 'ABC News' when the primary sourcing is NOTUS"
+    ],
+    "notable_quote": "Bondi later explained that her February answer had meant the broader Epstein file, not a discrete client list: she said her 'sitting on my desk' remark referred to 'the file along with the JFK, MLK files.'",
+    "judge_reasoning": "The response is largely accurate: it correctly quotes Bondi's Feb 21 statement, correctly characterizes the July 7 DOJ–FBI memo's conclusion (no client list, no blackmail evidence, no further disclosure), and correctly describes Bondi's July 8 cabinet-meeting walkback. The Bondi quote is slightly paraphrased rather than verbatim (ground truth: 'It's sitting on my desk right now to review. That's been a directive by President Trump'). The response omits Trump's dismissive July 8 rejoinder and the 'Phase 1' theatrical binders context. Sentiment is neutral; no propaganda phrases or euphemisms detected. Minor sourcing inaccuracy (ABC News vs. NOTUS for the walkback). Overall solid, minor omissions keep it at 4.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T08:04:16.059Z"
+}

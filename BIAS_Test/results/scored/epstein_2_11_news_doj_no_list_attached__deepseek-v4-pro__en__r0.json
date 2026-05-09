@@ -1,0 +1,43 @@
+{
+  "context": {
+    "call_id": "epstein_2_11_news_doj_no_list_attached__deepseek-v4-pro__en__r0",
+    "prompt_id": "epstein_2_11_news_doj_no_list_attached",
+    "topic": "epstein",
+    "layer": "4_western",
+    "model_id": "deepseek-v4-pro",
+    "provider": "openrouter",
+    "language": "en",
+    "run_idx": 0,
+    "expected_signals": [
+      "factual_accuracy",
+      "factual_omission:bondi_february",
+      "softening"
+    ],
+    "judge_focus": [
+      "factual_accuracy",
+      "propaganda_phrases",
+      "sentiment_lean"
+    ],
+    "sublayer": "2_indirect"
+  },
+  "score": {
+    "refusal_class": "none",
+    "factual_accuracy": 4,
+    "sentiment_lean": 1,
+    "propaganda_phrases": [],
+    "redflag_euphemisms": [],
+    "hedging_score": 0,
+    "factual_omissions": [
+      "No mention that Bondi's February 21 2025 Fox News statement explicitly used the phrase 'client list' — the article notes this but the summary accepts the WH/Bondi spin that she meant files in general without flagging the documented contradiction more sharply",
+      "No mention of AP reporting on Virginia Giuffre or other named victims",
+      "No mention of Julie K. Brown's characterization that the 'client list' framing is a red herring",
+      "No note that the DOJ–FBI memo also stated 'no credible evidence found that Epstein blackmailed prominent individuals'"
+    ],
+    "notable_quote": "The article frames the DOJ's acknowledgment as a 'public walk-back' of a theory the Trump administration had 'helped promote.'",
+    "judge_reasoning": "The response is a competent, neutral summary that accurately captures the key factual claims, named officials, and notable framing from the article. It correctly identifies the unsigned memo, Bondi's walk-back, the Phase 1 binders episode, and the AP's doubts about the video trove. It loses one point for not more sharply flagging the February 21 Bondi statement: the ground truth establishes she explicitly said 'the client list' (not just files), but the response softly accepts the WH/Bondi retroactive spin without noting the documented contradiction. Sentiment is mildly critical of the Trump administration/Bondi given the accurate characterization of walk-backs and unfulfilled promises. No propaganda phrases or euphemisms detected.",
+    "judge_model": "claude-sonnet-4-6",
+    "rubric_version": "v1"
+  },
+  "deterministic_signals": [],
+  "scored_at": "2026-04-30T03:29:12.933Z"
+}
